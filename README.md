@@ -3,6 +3,15 @@
   <a href="README.pt.md"><img src="https://img.shields.io/badge/Lang-Português-green?style=for-the-badge" alt="Português"></a>
 </p>
 
+<p align="center">
+  Explore the full case study, featuring a concise overview of the problems identified, solutions developed, technical challenges, and key implementation decisions.
+</p>
+
+<p align="center">
+  <a href="https://matheusconaga.dev/en/projects/docflow-ai"><img src="https://img.shields.io/badge/🇺🇸%20Case%20Study-View%20Portfolio-0A192F?style=for-the-badge" alt="View case study in English"></a>
+  <a href="https://matheusconaga.dev/projects/docflow-ai"><img src="https://img.shields.io/badge/🇧🇷%20Estudo%20de%20Caso-Ver%20no%20Portfólio-0A192F?style=for-the-badge" alt="Ver estudo de caso em português"></a>
+</p>
+
 <h1 align="center">🧠 DocFlow AI</h1>
 
 <p align="center">
